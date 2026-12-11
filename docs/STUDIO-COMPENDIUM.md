@@ -12,6 +12,10 @@
 
 Multiple actors can see different cards. Filter by actor before rendering or sending context to a model; hiding a field with CSS is not sufficient. Do not reveal exact hidden stats or unidentified abilities automatically. A player can ask a question without an action, roll or state write. A trusted GM can deliberately reveal a fact through the journal; hidden truth does not become a fact because an NPC says it. Link learned information to source events so it survives reopen and can be corrected without silent retcons.
 
+## Encounter-ready without artwork
+
+A creature eligible for encounter selection must have a complete, validated rules profile for the active ruleset, including the mechanics it actually uses, plus guidance for the Director on how it behaves. The encounter generator selects a valid version-pinned creature ID; it does not invent missing stats. Portraits, tokens and illustrations are separately attributed optional assets. Missing art falls back to a neutral silhouette, token or text without disabling the creature or leaking its identity. Missing required rules fields block encounter use. This covers licensed and original creatures actually in Atlas, not every creature in an external book.
+
 ## Import in Studio
 
 1. Open **Studio → Compendium → Add Pack**. Install the bundled, attributed Atlas SRD pack, add a compatible Atlas pack from a source that grants permission, or create original content in Studio. Start with typed JSON records in a versioned Atlas package; add external format adapters one at a time. Ordinary data packs do not execute code.
