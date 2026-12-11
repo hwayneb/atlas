@@ -16,6 +16,10 @@ Multiple actors can see different cards. Filter by actor before rendering or sen
 
 A creature eligible for encounter selection must have a complete, validated rules profile for the active ruleset, including the mechanics it actually uses, plus guidance for the Director on how it behaves. The encounter generator selects a valid version-pinned creature ID; it does not invent missing stats. Portraits, tokens and illustrations are separately attributed optional assets. Missing art falls back to a neutral silhouette, token or text without disabling the creature or leaking its identity. Missing required rules fields block encounter use. This covers licensed and original creatures actually in Atlas, not every creature in an external book.
 
+## Create art during authoring, reuse it during play
+
+Create, select or generate original or separately licensed artwork when authoring the campaign in Studio. Preview it with the actual encounter and approve it there. Save the asset in the reusable Atlas library with a stable ID, explicit version, provenance and reuse rights. A campaign pins the approved asset version alongside its rules and content versions. Later campaigns can reference it without regenerating or duplicating the asset. At play time, load the saved local asset; routine play and reload never depend on live art generation. If it is unavailable or no art was authored, use the neutral fallback and keep playing. Shared/exported campaigns include only assets with suitable redistribution rights, and later edits create a new version rather than silently changing a previously published campaign.
+
 ## Import in Studio
 
 1. Open **Studio → Compendium → Add Pack**. Install the bundled, attributed Atlas SRD pack, add a compatible Atlas pack from a source that grants permission, or create original content in Studio. Start with typed JSON records in a versioned Atlas package; add external format adapters one at a time. Ordinary data packs do not execute code.
