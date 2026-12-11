@@ -15,6 +15,8 @@ This log records major product and architecture decisions for Atlas. It is inten
 | [ADR-0005](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0005-offline-first-architecture.md) | Accepted | Offline-First Architecture |
 | [ADR-0006](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0006-plugin-first-and-ai-agnostic-design.md) | Accepted | Plugin-First and AI-Agnostic Design |
 
+New active delivery decision: [ADR-0007: One Atlas Runtime and Campaign Reliability](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0007-one-atlas-runtime-and-campaign-reliability.md).
+
 ## Chronological Summary
 
 ### 2026-07-11: Repository Is The Authoritative Project Memory
@@ -83,3 +85,9 @@ New architecture decisions should be recorded as ADRs when they:
 - Reverse or materially revise an accepted decision.
 
 Use this log as the index and concise history. Keep detailed rationale in the relevant ADR.
+
+### 2026-12-11: One Atlas product; prove campaign reliability before breadth
+
+- [ADR-0007: One Atlas Runtime and Campaign Reliability](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0007-one-atlas-runtime-and-campaign-reliability.md) records shared Mac/web authority, selective reuse, optional AI, and the native presentation boundary.
+- [Campaign Reliability](docs/CAMPAIGN-RELIABILITY.md) records testable requirements and release gates.
+- [Tool and Research Review](docs/TOOL-AND-RESEARCH-REVIEW.md) records what to borrow, defer or reject, and the independent design review disposition. Approval of the direction is not implementation or release validation.

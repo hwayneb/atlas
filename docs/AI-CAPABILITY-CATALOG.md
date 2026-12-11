@@ -1,5 +1,7 @@
 # Atlas AI Capability Catalog
 
+> Current delivery requirements: Natural-language intent is not a keyword script. Capabilities consume audience-filtered, head-bound Lore facts and return suggestions. Provider text or audio cannot commit decisions, invent a roll or authorize a player action. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 Atlas is AI-agnostic. The platform should request capabilities rather than bind product behavior to one provider, model, cloud service, or prompt format.
 
 This catalog defines provider-independent AI capabilities. Local models, OpenAI, Anthropic, Google, and future providers should be interchangeable behind these interfaces when they satisfy the capability contract.

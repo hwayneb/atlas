@@ -1,5 +1,7 @@
 # Atlas Engine Contracts
 
+> Current delivery requirements: The shared Mac/web playthrough must preserve event authority, validate run/actor/head/command identity, and expose only scoped lore and projections. The Director proposes; Rules adjudicates and Runtime commits; Presentation never writes state from narration. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 Architecture v1.0
 
 This document defines the boundaries between the seven Atlas engines. It is the practical companion to [../ARCHITECTURE.md](../ARCHITECTURE.md): architecture explains the model; contracts define ownership, interfaces, events, dependencies, and extension points.

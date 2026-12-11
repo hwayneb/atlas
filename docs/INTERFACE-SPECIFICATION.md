@@ -1,5 +1,7 @@
 # Atlas Interface Specification
 
+> Current delivery requirements: Mac and browser use the same typed commands, expected-head and idempotency semantics. Voice and text inputs converge before the command boundary. Read models apply visibility before any provider, UI or speech output. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 Architecture v1.0
 
 This document defines language-independent interface expectations between Atlas engines. It complements [ENGINE-CONTRACTS.md](ENGINE-CONTRACTS.md): engine contracts define ownership; this specification defines how engines communicate.

@@ -1,5 +1,7 @@
 # Campaign Runtime API Contracts
 
+> The existing slice contracts below remain in force. The [shared-client reliability requirements](../CAMPAIGN-RELIABILITY.md) additionally require actor/run/head validation, exactly-once outcomes, and audience-scoped reads. A bundled local helper, if selected, is an implementation adapter, not a network service.
+
 ## 1. Purpose
 
 This document is the canonical runtime API contract for the Atlas Campaign Runtime.

@@ -1,5 +1,7 @@
 # Atlas Runtime State Machine
 
+> Current delivery requirements: Track the proposal, committed event, generated narration and playback independently. An interruption cancels stale output, not a committed event, and does not turn an unheard proposal into canon. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 This document describes the campaign, session, scene, turn, encounter, save, replay, and resume lifecycle. It defines how Atlas moves from durable campaign data into active play and back again.
 
 ## Lifecycle Overview
