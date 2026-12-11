@@ -46,6 +46,8 @@ Detailed architecture references:
 - [Campaign Reliability](docs/CAMPAIGN-RELIABILITY.md)
 - [Tool and Research Review](docs/TOOL-AND-RESEARCH-REVIEW.md)
 
+- [Visual reference gallery](docs/visual-reference/README.md): gameplay, travel, encounters, Studio, architecture, and motion.
+
 ## Run Locally
 
 Open `index.html` directly, or serve the folder with any static file server:
