@@ -1,5 +1,7 @@
 # Atlas Project Blueprint
 
+**Current delivery plan:** One shared runtime, two clients, distinct Play, Director and Studio modes. Extend the original Atlas architecture rather than maintaining a second product. First prove the chapter from speech or text through rules, a visible consequence and save/reopen. Then expand world and campaign authoring.
+
 Atlas is an AI-native tabletop operating system for creating and playing persistent roleplaying worlds. It began as an offline-first solo D&D campaign engine, but Architecture v1.0 broadens the project into a rules-agnostic, plugin-driven platform for many tabletop systems and campaign styles.
 
 The project goal is to create a local-first campaign runtime where the player owns campaign packages, save files, assets, plugin configuration, and event history. Cloud AI may become an optional enhancement later, but it must never be required for core play, save restoration, replay, rules, or campaign progression.
@@ -49,10 +51,4 @@ Atlas currently includes:
 
 ## Next Engineering Focus
 
-The next major implementation milestone is the Campaign Director MVP. It should validate the seven-engine architecture by coordinating scene lifecycle, player intent routing, NPC activation, AI capability requests, rules integration, campaign memory, and event generation without owning game mechanics.
-
-## TODO
-
-- Confirm final end-user product naming for campaign packages and save file extensions.
-- Reconcile the early localStorage save manager with the event-sourced runtime Save Manager design.
-- Define the first playable vertical slice that uses the runtime event log end to end.
+Integrate the Campaign Director with the existing runtime and prove the exact first slice in the [roadmap](ROADMAP.md). The [reliability contract](docs/CAMPAIGN-RELIABILITY.md) defines the acceptance checks. Naming for package/save extensions and Save Manager reconciliation remain open; do not force a migration of existing saves to prove the slice.

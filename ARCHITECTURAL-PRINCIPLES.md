@@ -102,3 +102,13 @@ Atlas feature work should follow this lifecycle:
 6. Documentation update: update roadmap, decision log, feature status, and related architecture docs.
 
 No feature is complete until tests pass, documentation is updated, and the decision history is clear.
+
+## Campaign reliability rules
+
+- One Atlas runtime owns campaign state. A UI, provider, projection, context summary, or renderer cannot update it directly.
+- Build each AI request from a small, revision-bound context with provenance. Filter by actor and audience before provider calls, display, audio, export or logs.
+- Player questions, hypotheticals, negation and unclear intent do not commit moves. Only valid actor-authorized commands reach Rules and Runtime.
+- Replay restores recorded outcomes. An interrupted, repeated or reordered input cannot buy twice, reroll or silently rewrite canon.
+- Prefer one testable playthrough to a platform expansion. Reuse selectively and review license, dependencies and exit cost before importing code or assets.
+
+See the [reliability requirements](docs/CAMPAIGN-RELIABILITY.md) and [current ADR](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0007-one-atlas-runtime-and-campaign-reliability.md).

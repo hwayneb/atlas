@@ -237,7 +237,7 @@ For the full lifecycle model, see [docs/RUNTIME-STATE-MACHINE.md](docs/RUNTIME-S
 
 ## Vertical Slice Priority
 
-The next major engineering milestone is the first playable vertical slice:
+The next major engineering milestone is the first playable vertical slice in the [roadmap](ROADMAP.md):
 
 - One GM or AI Campaign Director
 - One player
@@ -252,3 +252,25 @@ The next major engineering milestone is the first playable vertical slice:
 - Offline Mac and iPad operation
 
 Architecture should support the platform vision, but each release must move Atlas closer to playable fun.
+
+## Shared runtime delivery and trust boundaries
+
+```text
+Mac (SwiftUI) / browser Play      Director / Studio
+        | voice or text intents       | role-scoped queries and commands
+        +-----------------------------+
+                       |
+             Campaign Director <---- scoped Lore context
+                 |              (confirmed facts, reports, unknowns)
+         validated commands
+                 v
+           Rules + Runtime ------> event journal / portable save
+                                      |
+                             visibility-scoped projections
+                                      v
+                        map / journal / text / spoken narration
+```
+
+Seven engines remain logical boundaries. Clients have no parallel rules, event log, save authority or AI-only write path. Optional AI/voice adapters receive a filtered packet and return suggestions. The World Engine supplies locations, motives, opportunities and event-driven clocks. Creator owns authoring and module packaging, not live run mutations. Presentation uses the same visibility-filtered state on both surfaces.
+
+Prototype an embedded JavaScriptCore runtime only if the shared logic is independent of browser APIs and passes parity. Otherwise evaluate a bundled private standard-I/O helper with no listening port or account requirement. This adapter choice is open. SwiftUI is the first Mac presentation choice; SpriteKit or a bounded Godot test is justified only by a proven presentation need. See [ADR-0007](docs/ARCHITECTURE-DECISION-RECORDS/ADR-0007-one-atlas-runtime-and-campaign-reliability.md).

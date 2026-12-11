@@ -28,7 +28,11 @@ Build the definitive AI-powered tabletop platform for creating and playing persi
 
 ## North Star
 
-Atlas enables cinematic, persistent, offline-first roleplaying for any game system through a plugin-based architecture where AI acts as an intelligent Campaign Director rather than merely a chatbot.
+Start a campaign on your Mac, speak as naturally as you would at a table, and return next session to a world that remembers what actually happened. The DM can improvise, but it never takes your turn, invents a roll, or changes the save to fit its narration. Atlas should grow from that reliable core into a portable tabletop platform for players, GMs, and creators.
+
+## First product slice
+
+One Atlas product: native Mac and web clients for the same campaign runtime, with Studio for authoring and Director Mode for inspecting and guiding play. Start with one polished, voice-first solo chapter; prove that a second actor can act without mixing up characters before expanding to broader multiplayer. Text stays fully playable without a cloud service. The world should offer consequences, not a menu of magic phrases.
 
 ## Product Positioning
 

@@ -1,5 +1,7 @@
 # Atlas Plugin SDK
 
+> Current delivery requirements: Provider, rules, maps, artwork and authoring integrations require reviewed licensing, a narrow adapter and fixture validation. Plugins must not override audience scoping, authoritative rules or journal-backed state. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 Atlas is plugin-first. Rules, settings, art, audio, voices, AI personalities, authoring tools, and future extensions should be replaceable without modifying the core runtime.
 
 This document defines the expected plugin model. It should be read with [ENGINE-CONTRACTS.md](ENGINE-CONTRACTS.md), [DATA-MODEL.md](DATA-MODEL.md), and [../ARCHITECTURAL-PRINCIPLES.md](../ARCHITECTURAL-PRINCIPLES.md).

@@ -50,3 +50,7 @@ This manifesto is the project's identity document. When a product or architectur
 - Does it make storytelling richer?
 
 For the practical product framing, see [PRODUCT-VISION.md](PRODUCT-VISION.md). For engineering rules, see [ARCHITECTURAL-PRINCIPLES.md](ARCHITECTURAL-PRINCIPLES.md). For provider-agnostic AI behavior, see [docs/AI-CAPABILITY-CATALOG.md](docs/AI-CAPABILITY-CATALOG.md).
+
+## What a player can count on
+
+Say what you want to try. Your DM can improvise a response, not choose for you. At the next session the world remembers what happened, who witnessed it and what is still unknown. A player can spend an afternoon bargaining without the story forcing a fight or a larger threat. Voice and visuals help tell the story; neither is required to recover it.

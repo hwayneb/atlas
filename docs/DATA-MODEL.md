@@ -1,5 +1,7 @@
 # Atlas Data Model
 
+> Current delivery requirements: Preserve the distinction between a journal-backed fact, an attributed claim, viewer knowledge, and an unknown. A derived summary is rebuildable. Correction events retain provenance and superseded references; client caches do not change authority. See [Campaign Reliability](CAMPAIGN-RELIABILITY.md).
+
 Atlas campaigns are data. The event log is the source of truth, while projections, snapshots, indexes, and views are derived from events.
 
 This document defines core domain entities and ownership boundaries. It should be read with [ENGINE-CONTRACTS.md](ENGINE-CONTRACTS.md), [PLUGIN-SDK.md](PLUGIN-SDK.md), and [../ARCHITECTURE.md](../ARCHITECTURE.md).

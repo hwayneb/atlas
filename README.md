@@ -1,5 +1,7 @@
 # Atlas
 
+**Current direction:** One Atlas product and shared campaign runtime, with web and a planned native Mac client. The existing web shell is available from this checkout; the native shared-runtime and voice playthrough are not yet verified. Start with [the roadmap](ROADMAP.md), [current feature status](FEATURE-STATUS.md), and [the reliability requirements](docs/CAMPAIGN-RELIABILITY.md).
+
 Atlas is an AI-native tabletop RPG platform for cinematic, persistent, offline-first roleplaying. The long-term architecture treats Atlas as a tabletop operating system: campaigns are local, portable, event-sourced worlds, and rules systems, AI providers, content, presentation layers, and creator tools are replaceable through stable engine boundaries.
 
 Core play must remain offline-first. Cloud AI and online services may enhance Atlas, but they must never be required for core play, save restoration, replay, rules, campaign progression, or local ownership of campaign data.
@@ -40,6 +42,9 @@ Detailed architecture references:
 - [Plugin SDK](docs/PLUGIN-SDK.md)
 - [AI Capability Catalog](docs/AI-CAPABILITY-CATALOG.md)
 - [Runtime State Machine](docs/RUNTIME-STATE-MACHINE.md)
+
+- [Campaign Reliability](docs/CAMPAIGN-RELIABILITY.md)
+- [Tool and Research Review](docs/TOOL-AND-RESEARCH-REVIEW.md)
 
 ## Run Locally
 
