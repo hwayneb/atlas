@@ -20,6 +20,8 @@ Multiple actors can see different cards. Filter by actor before rendering or sen
 4. **Pin the version at play:** Campaigns refer to stable content IDs and exact pack/rules versions; keep those versions available for reopen and replay. Upgrades are explicit, previewed and reversible for future selection without rewriting recorded history. Check conflicting imported IDs; never silently overwrite an existing campaign's rule or character.
 5. **Export only what can travel:** Retain required source records and credits. Where content is local-only or redistribution rights are absent, omit the content and export only permitted references. Players never receive the GM's private encounter notes just because a module is exportable.
 
+See the [rules source catalog](RULES-SOURCE-CATALOG.md) for candidate SRDs and their dispositions, and the [Atlas DM Guide](ATLAS-DM-GUIDE.md) for engine procedures and AI DM coaching.
+
 ## D&D source boundaries
 
 - Seed the Compendium with eligible text and records from [Wizards' SRD 5.2.1](https://www.dndbeyond.com/srd) under CC BY 4.0: rules and included stat blocks, spells, gear, and items, with attribution and modification notes. Review actual inclusion; a product name, artwork or book title is not permission.
