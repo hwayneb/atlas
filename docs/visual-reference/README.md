@@ -24,6 +24,10 @@ Product design targets for **one Atlas**, with an installable native Mac client 
 4. **Town and dungeon:** Default to landmarks, paths and visible exits. Zoom or recenter without affecting game state. Show an accessible local grid when ranges, movement, line of sight or cover matter; outside that scene, hide it again. Grid units, sizes and movement come from the ruleset.
 5. **Tactics:** Present initiative, range, cover and outcomes on the map; cinematic artwork can sit beside it. Optional cards expose common actions or explain a rule. A player can still say “I dive behind the fallen wall and call for the guard to retreat.” The rules and state, not the cards or narrator, decide whether it works.
 
+## Creature and NPC reference cards
+
+Cards are optional views of what the player knows. The same creature has a full GM record in Studio, while the first-sighting player card shows only observed traits. See [the Compendium and encounter card design](../STUDIO-COMPENDIUM.md) for the import workflow and source boundaries.
+
 ## Where rules live
 
 | Surface | Owns |
