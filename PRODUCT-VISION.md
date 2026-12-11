@@ -32,7 +32,7 @@ Start a campaign on your Mac, speak as naturally as you would at a table, and re
 
 ## First product slice
 
-One Atlas product: native Mac and web clients for the same campaign runtime, with Studio for authoring and Director Mode for inspecting and guiding play. Start with one polished, voice-first solo chapter; prove that a second actor can act without mixing up characters before expanding to broader multiplayer. Text stays fully playable without a cloud service. The world should offer consequences, not a menu of magic phrases.
+One Atlas product: native Mac and web clients for the same campaign runtime, with Studio for authoring and Director Mode for inspecting and guiding play. Start with one polished, voice-first solo chapter; prove that a second actor can act without mixing up characters before expanding to broader multiplayer. Text stays fully playable without a cloud service. The world should offer consequences, not a menu of magic phrases. A player can find their bearings and act without manipulating a camera: keep a clear current-location marker, a quick recenter affordance, and keyboard-accessible map controls. A visually appealing miniature view is optional, not the way players must navigate.
 
 ## Product Positioning
 

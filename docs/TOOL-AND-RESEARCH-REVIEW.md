@@ -10,8 +10,12 @@
 | [Foundry map notes](https://foundryvtt.com/article/map-notes/) and [Roll20 module guidance](https://roll20partners.zendesk.com/hc/en-us/articles/10269636794519-Creating-Game-Content-on-Roll20) | Borrow visibility and packaging patterns, not either product's runtime | Use audience-scoped maps and portable modules. |
 | [Old Greg’s methodology](https://www.oldgregstavern.com/ai-rpg/method), 2d6 Dungeon | Borrow playtest method and tabletop pacing cues | Include difficult off-script turns and assess mechanical correctness separately. Do not copy proprietary text, content or code. |
 | [Ink](https://github.com/inkle/ink), [Tiled](https://www.mapeditor.org/), [Azgaar](https://github.com/Azgaar/Fantasy-Map-Generator) | Optional prototype candidates | Ink only for authored opportunities, Tiled/Azgaar only as map inputs. Review license, format and maintenance before committing to any import. |
-| Demeo, Pillowfort, Genie and earlier renderer comparisons | Visual or presentation references only | Start with SwiftUI; use SpriteKit if richer 2D warrants it; only test Godot against a demonstrated spatial need. Defer added toolchain, Unity, and generated-world platforms. |
+| Pillowfort, Genie and earlier renderer comparisons | Visual or presentation references only | Start with SwiftUI; use SpriteKit if richer 2D warrants it; only test Godot against a demonstrated spatial need. Defer added toolchain, Unity, and generated-world platforms. |
 | [D&D SRD licensing and downloads](https://www.dndbeyond.com/srd) | Start with eligible, attributed SRD 5.2.1 and original content | Rules remain independent of the Director. No assumption that books, artwork or proprietary creatures can be redistributed. |
+
+## Navigation references
+
+Do not use Demeo as the Atlas gameplay or navigation reference. Avoid a forced linear path and camera manipulation as a prerequisite for acting. Keep the cinematic spatial art where useful; give players a simple top-down orientation view and let them act from voice or text without touching the map.
 
 ## Evidence behind the reliability work
 

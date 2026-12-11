@@ -12,6 +12,8 @@ These requirements are acceptance criteria, not statements of what ships today. 
 | REL-06 | Interrupted speech changes the outcome | Track proposed, committed, generated and playback/heard-as-best-known separately. Stop discards stale audio and does not rewind or commit a move; do not assume the player heard a cut-off sentence. | Interrupt before a promise is finished. Re-ask: restate an already committed promise once, but never confirm an uncommitted one. Continue by text through the same command path. |
 | REL-07 | Native/client drift, unreliable saves | Mac/web projections restore the same head and results without invoking AI or fresh rolls. No access to original player saves needed for acceptance. | Isolated fixture produces both branches and their onward moves; compare journal, map and state after cold reopen. |
 
+| REL-08 | A fixed path or camera controls block play | Keep the current location and known exits legible in a top-down map with one-step recenter and keyboard access. Game actions remain available from speech or text without rotating or dragging a camera. | Starting at the weir, locate yourself, ask about an available exit and take a different valid action without camera manipulation. Verify backtracking or declining where the authored state permits it. |
+
 ## Context and turn flow
 
 1. Identify actor, run, venue and expected head. Scope facts to the audience before exposing them beyond the engine, including provider logs and debug views. Keep the packet focused on the current scene, facts that constrain the action and explicit unknowns.
